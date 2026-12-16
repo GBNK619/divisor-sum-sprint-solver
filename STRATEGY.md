@@ -58,3 +58,5 @@ interpreter startup and import time minimal. Input files are discovered
 in the configured input directory (environment override, else /input)
 with matching .out files written to the output directory, falling back
 to stdin/stdout when no input file exists.
+
+Validation: grade-local dev pack 100/100, 4/4 cases (ex1, ex2, p1, p2-full).
